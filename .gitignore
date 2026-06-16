@@ -1,0 +1,7 @@
+# Üretilen veri setleri
+*.csv
+
+# Editör ve sistem dosyaları
+.vscode/
+__pycache__/
+.DS_Store
